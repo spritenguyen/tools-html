@@ -8,13 +8,21 @@ Trang chủ: [Tools HTML](https://spritenguyen.github.io/tools-html/) (sẽ ho�
 
 Khi một công cụ được phát hành, nó sẽ xuất hiện trên trang chủ và trong thư mục `tools/`. Anh/chị cũng có thể tải file HTML về để mở trên trình duyệt tương thích.
 
-**Hiện tại:** kho công cụ mới được khởi tạo; công cụ đầu tiên đang được kiểm tra, chưa phát hành.
+## Công cụ hiện có
+
+| Công cụ | Phiên bản | Mô tả |
+| --- | --- | --- |
+| [Image Prompt Builder](tools/image-prompt-builder.html) | **v1.0.0-beta.1** | Ghép prompt tạo ảnh theo brief, preset và 6 profile model; hoạt động tại trình duyệt, không API. |
+
+**Image Prompt Builder — Public Beta:** Nhập ý tưởng, gợi ý preset, chọn model rồi sao chép prompt. Có thể tải file HTML và mở bằng trình duyệt tương thích; công cụ không tự dịch hoặc tạo ảnh. Bản beta chưa được kiểm thử trên mọi trình duyệt và chưa đánh giá ảnh sinh ra ở từng model. Vui lòng [báo lỗi hoặc góp ý](https://github.com/spritenguyen/tools-html/issues). Tuân thủ quyền sử dụng nội dung, chính sách model và khai báo nội dung AI khi áp dụng.
 
 ## Cấu trúc
 
 ```text
 tools-html/
 ├── index.html          # Trang tổng hợp
+├── tools/
+│   └── image-prompt-builder.html
 ├── README.md
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
@@ -22,7 +30,7 @@ tools-html/
 └── .nojekyll           # Triển khai website tĩnh
 ```
 
-Thư mục `tools/` sẽ được tạo khi có công cụ được phát hành. Không cần backend, database hoặc cài đặt npm để sử dụng các công cụ HTML độc lập.
+Không cần backend, database hoặc cài đặt npm để sử dụng các công cụ HTML độc lập.
 
 ## Đóng góp
 
