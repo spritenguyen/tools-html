@@ -1,44 +1,24 @@
 # Tools HTML
 
-Bộ sưu tập các công cụ HTML nhỏ gọn, được xây dựng với AI để hỗ trợ công việc và cuộc sống hằng ngày. Miễn phí, mã nguồn mở, chạy trực tiếp trên trình duyệt máy tính và điện thoại, không cần cài đặt. Hoan nghênh mọi người đóng góp công cụ, ý tưởng và cùng phát triển kho tiện ích cho cộng đồng.
+Bộ sưu tập tiện ích HTML miễn phí, phi thương mại, tự chứa, hỗ trợ tiếng Việt và tiếng Anh. Các chức năng chạy trên trình duyệt, không cần cài phần mềm hoặc tạo tài khoản để xử lý dữ liệu. Được phát triển bởi [Doãn Bình](https://www.facebook.com/share/1EVLzzfiyd/).
 
-## Sử dụng
+## Công cụ
 
-Trang chủ: [Tools HTML](https://spritenguyen.github.io/tools-html/) (sẽ hoạt động sau khi GitHub Pages được bật).
-
-Khi một công cụ được phát hành, nó sẽ xuất hiện trên trang chủ và trong thư mục `tools/`. Anh/chị cũng có thể tải file HTML về để mở trên trình duyệt tương thích.
-
-## Công cụ hiện có
-
-| Công cụ | Phiên bản | Mô tả |
+| Công cụ | Phiên bản beta | Mô tả |
 | --- | --- | --- |
-| [Image Prompt Builder](tools/image-prompt-builder.html) | **v1.0.0-beta.1** | Ghép prompt tạo ảnh theo brief, preset và 6 profile model; hoạt động tại trình duyệt, không API. |
+| [Image Prompt Builder](tools/image-prompt-builder.html) | 1.0.0-beta.2 | Ghép prompt theo brief, preset, profile model. Không chạy AI, tự dịch hoặc tạo ảnh. |
+| [Image File Toolkit](tools/image-file-toolkit.html) | 2.1.0-beta.1 | Kiểm tra cấu trúc ảnh, sao chép bảo toàn nguồn gốc, đổi kích thước/định dạng đủ điều kiện, ZIP và báo cáo. |
+| [QR Toolkit](tools/qr-toolkit.html) | 0.1.0-beta.1 | Tạo QR tĩnh URL, text, Wi-Fi, vCard; đọc từ ảnh, xuất PNG/SVG. |
+| [Vietnamese Text Toolkit](tools/vietnamese-text-toolkit.html) | 0.1.0-beta.1 | Chuẩn hóa, bỏ dấu, slug, đếm từ ước tính, lọc dòng trùng, so sánh dòng. |
 
-**Image Prompt Builder — Public Beta:** Nhập ý tưởng, gợi ý preset, chọn model rồi sao chép prompt. Có thể tải file HTML và mở bằng trình duyệt tương thích; công cụ không tự dịch hoặc tạo ảnh. Bản beta chưa được kiểm thử trên mọi trình duyệt và chưa đánh giá ảnh sinh ra ở từng model. Vui lòng [báo lỗi hoặc góp ý](https://github.com/spritenguyen/tools-html/issues). Tuân thủ quyền sử dụng nội dung, chính sách model và khai báo nội dung AI khi áp dụng.
+Mở [trang chủ](index.html), chọn công cụ hoặc tải HTML và mở bằng trình duyệt tương thích. VI/EN tự chọn theo ngôn ngữ trình duyệt và có nút đổi giao diện, không tự dịch dữ liệu đầu vào. Các bản beta chưa được kiểm thử trên mọi thiết bị; kiểm tra kết quả trước khi sử dụng.
 
-## Cấu trúc
+## Quyền riêng tư và sử dụng có trách nhiệm
 
-```text
-tools-html/
-├── index.html          # Trang tổng hợp
-├── tools/
-│   └── image-prompt-builder.html
-├── README.md
-├── CONTRIBUTING.md
-├── CHANGELOG.md
-├── LICENSE             # MIT
-└── .nojekyll           # Triển khai website tĩnh
-```
+Đọc [quyền riêng tư và giới hạn](PRIVACY.md). Công cụ không tự gửi payload, ảnh, văn bản, prompt hoặc mật khẩu đến máy chủ. Prompt chỉ lưu vào bộ nhớ trình duyệt khi anh/chị chọn lưu. Việc truy cập website và sử dụng liên kết ngoài chịu chính sách của dịch vụ tương ứng.
 
-Không cần backend, database hoặc cài đặt npm để sử dụng các công cụ HTML độc lập.
-
-## Đóng góp
-
-- Gửi ý tưởng hoặc báo lỗi tại [Issues](https://github.com/spritenguyen/tools-html/issues).
-- Nếu muốn đóng góp mã nguồn, xem [CONTRIBUTING.md](CONTRIBUTING.md) và mở Pull Request.
+Gửi [góp ý qua GitHub Issues](https://github.com/spritenguyen/tools-html/issues) bằng dữ liệu ví dụ; không đưa file thật, dữ liệu cá nhân, khóa hoặc mật khẩu vào Issue công khai. Xem [hướng dẫn đóng góp](CONTRIBUTING.md).
 
 ## Giấy phép
 
-Mã nguồn và tài liệu được công bố theo [MIT License](LICENSE), trừ khi một thành phần có giấy phép riêng được nêu rõ.
-
-Mỗi công cụ có thể có giới hạn về thiết bị, trình duyệt và dữ liệu. Kiểm tra đầu ra trước khi sử dụng cho công việc quan trọng.
+Mã nguồn dự án phát hành theo [MIT](LICENSE), trừ thành phần có giấy phép riêng. QR Toolkit dùng qrcode-generator (MIT) và jsQR (Apache-2.0); xem [thông báo bên thứ ba](THIRD_PARTY_NOTICES.md). Logo và tài sản thương hiệu Doãn Bình không nằm trong giấy phép MIT của mã nguồn; quyền xem và fork trên GitHub theo điều khoản nền tảng, không cấp quyền sử dụng thương hiệu nói chung.

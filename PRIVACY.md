@@ -1,0 +1,23 @@
+# Quyền riêng tư và giới hạn / Privacy and limitations
+
+## Tiếng Việt
+
+- Tools HTML là bộ tiện ích client-side. Mã công cụ không có backend, analytics, SDK mạng xã hội hoặc API AI; không tự tải ảnh, văn bản, prompt hay nội dung QR lên mạng. Trình duyệt, hệ điều hành và các tiện ích mở rộng nằm ngoài phạm vi kiểm soát của dự án.
+- Khi truy cập bản web, dịch vụ lưu trữ GitHub có thể xử lý thông tin truy cập theo [chính sách quyền riêng tư của GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Tải HTML và mở cục bộ nếu không muốn truy cập trang web mỗi lần.
+- Image Prompt Builder chỉ lưu project vào localStorage khi anh/chị chọn Lưu; chọn Xóa bản lưu tại máy để xóa project đã lưu trong trình duyệt hiện tại. File JSON/TXT đã tải xuống, clipboard, dữ liệu trong tab đang mở được quản lý riêng. Tránh lưu dữ liệu nhạy cảm trên thiết bị dùng chung.
+- Image File Toolkit giữ tệp gốc; báo cáo/copy có thể chứa tên tệp hoặc metadata, bản copy giữ nguyên cả dữ liệu riêng tư. Không thể chứng nhận ảnh không phải AI hoặc không còn watermark. Chỉ xử lý ảnh thường có quyền sử dụng, không chỉnh sửa/xóa dấu nguồn gốc bắt buộc; kiểm tra đầu ra trước khi chia sẻ.
+- QR Toolkit không tự mở nội dung đọc được. QR Wi-Fi hoặc danh thiếp có thể tiết lộ thông tin cho bất kỳ ai đọc mã; không chia sẻ mã chứa mật khẩu/thông tin không được phép. Công cụ không xử lý giao dịch thanh toán; không nhập mật khẩu tài khoản, dữ liệu thẻ, căn cước hoặc thông tin nhạy cảm.
+- Vietnamese Text Toolkit giữ đầu vào riêng với kết quả; đếm từ là ước tính. Chỉ dùng dữ liệu có quyền xử lý.
+- Liên kết feedback chỉ điền tên, phiên bản và mẫu trống. Anh/chị tự gửi Issue công khai trên GitHub; không đính kèm dữ liệu đầu vào, ảnh hoặc tài liệu cá nhân. Liên kết Facebook và tài liệu model là liên kết ngoài, chỉ truy cập khi anh/chị bấm. Nếu chuyển prompt sang dịch vụ AI bên ngoài, tự xem xét quyền, chính sách dịch vụ và nghĩa vụ minh bạch nội dung.
+- Dùng dữ liệu giả lập để báo lỗi. Muốn hỏi về quyền riêng tư, gửi câu hỏi chung không kèm dữ liệu cá nhân qua [GitHub Issues](https://github.com/spritenguyen/tools-html/issues). Không công khai chi tiết lỗ hổng hoặc dữ liệu bị ảnh hưởng. Nếu vô tình đăng dữ liệu cá nhân, hãy xóa nội dung nếu có thể và liên hệ GitHub Support để được hướng dẫn; dự án không yêu cầu dữ liệu này và không tái đăng nội dung riêng tư.
+
+## English
+
+- Tools HTML is a client-side utility collection. Tool code uses no backend, analytics, social media SDKs or AI APIs; it does not automatically upload image files, text, prompts or QR payloads. Browsers, operating systems and extensions are outside the project's control.
+- The web host may process access information under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Download the HTML and open it locally if you prefer not to revisit the hosted site.
+- Image Prompt Builder saves projects to browser localStorage only when you choose Save. Delete saved project removes that saved project in the current browser. Downloaded files, clipboard and the open tab are separate. Avoid saving sensitive inputs on shared devices.
+- Image File Toolkit preserves original files; copies/reports can contain filenames or metadata. Byte-for-byte copies retain private metadata. It cannot certify absence of AI generation, metadata or watermarks. Process only eligible ordinary images that you have permission to use; do not remove required provenance signals.
+- QR Toolkit never automatically opens decoded content. Wi-Fi/contact QR codes reveal their contents to anyone scanning them. Do not share confidential codes; no payment transactions; avoid account credentials, card numbers, identity documents or other sensitive information.
+- Vietnamese Text Toolkit preserves source input separately from results; word counts are estimates. Process only information you have permission to use.
+- Feedback prefills only tool name, version and an empty template. GitHub Issues are public and submitted by you. Do not attach inputs, private documents or personal data. Facebook and model documentation are external links, opened when clicked. Any prompt used with an external AI service is subject to its policies and applicable content-disclosure obligations.
+- Use synthetic examples for bug reports and general [privacy questions](https://github.com/spritenguyen/tools-html/issues). Do not post sensitive security details or affected data publicly. If you accidentally post personal data, remove it where possible and contact GitHub Support for guidance; the project does not request or republish private content.

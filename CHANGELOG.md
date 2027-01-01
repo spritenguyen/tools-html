@@ -1,5 +1,14 @@
 # Lịch sử thay đổi
 
+## 2027-01-01 — Giai đoạn 1 beta
+
+- Bổ sung giao diện VI/EN và feedback tự nguyện cho 4 công cụ; trang chủ liên kết đầy đủ.
+- Image Prompt Builder beta.2: giữ pipeline/preset, cho phép xóa project đã lưu ở trình duyệt.
+- Image File Toolkit 2.1.0-beta.1: giao diện song ngữ, bảo toàn byte và cơ chế tránh mất thông tin nguồn gốc.
+- QR Toolkit 0.1.0-beta.1: tạo/đọc QR tĩnh, PNG/SVG; kiểm tra giới hạn ảnh trước khi giải mã.
+- Vietnamese Text Toolkit 0.1.0-beta.1: chuẩn hóa, bỏ dấu, đếm ước tính, lọc dòng trùng, so sánh.
+- Bổ sung thông báo quyền riêng tư, giấy phép QR và phạm vi logo.
+
 ## 2027-01-01 — Image Prompt Builder v1.0.0-beta.1
 
 - Phát hành public beta: 11 preset, 30 trường thiết kế và 6 profile model.
