@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 2027-01-02 — Image File Toolkit 2.2.0-beta.1
+
+- Nén JPEG/WebP theo dung lượng mong muốn, báo rõ đạt hoặc chưa đạt; thêm cạnh dài tối đa tùy chỉnh.
+- Đánh dấu file trùng byte bằng SHA-256 và xem trước tên đầu ra cả batch. Giữ nguyên guard bảo toàn nguồn gốc và không tự xóa file.
+
 ## 2027-01-02 — QR Toolkit 0.2.0-beta.1
 
 - Thêm mã email, SMS và sự kiện lịch; chọn kích thước PNG/SVG 512, 1024, 2048 px.
