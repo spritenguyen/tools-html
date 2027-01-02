@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 2027-01-02 — Vietnamese Text Toolkit 0.2.0-beta.1
+
+- Tìm/thay thế chuỗi nguyên văn, lọc dòng giữ/loại, tiền tố/hậu tố và tần suất token Unicode xuất TSV.
+- Giữ 9 thao tác cũ; giới hạn kết quả để tránh tạo dữ liệu quá lớn. Không tải văn bản hoặc lưu vào trình duyệt.
+
 ## 2027-01-01 — Giai đoạn 1 beta
 
 - Bổ sung giao diện VI/EN và feedback tự nguyện cho 4 công cụ; trang chủ liên kết đầy đủ.

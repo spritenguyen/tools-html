@@ -9,7 +9,7 @@ Bộ sưu tập tiện ích HTML miễn phí, phi thương mại, tự chứa, h
 | [Image Prompt Builder](tools/image-prompt-builder.html) | 1.0.0-beta.2 | Ghép prompt theo brief, preset, profile model. Không chạy AI, tự dịch hoặc tạo ảnh. |
 | [Image File Toolkit](tools/image-file-toolkit.html) | 2.1.0-beta.1 | Kiểm tra cấu trúc ảnh, sao chép bảo toàn nguồn gốc, đổi kích thước/định dạng đủ điều kiện, ZIP và báo cáo. |
 | [QR Toolkit](tools/qr-toolkit.html) | 0.1.0-beta.1 | Tạo QR tĩnh URL, text, Wi-Fi, vCard; đọc từ ảnh, xuất PNG/SVG. |
-| [Vietnamese Text Toolkit](tools/vietnamese-text-toolkit.html) | 0.1.0-beta.1 | Chuẩn hóa, bỏ dấu, slug, đếm từ ước tính, lọc dòng trùng, so sánh dòng. |
+| [Vietnamese Text Toolkit](tools/vietnamese-text-toolkit.html) | 0.2.0-beta.1 | Chuẩn hóa, tìm/thay thế, lọc dòng, tiền tố/hậu tố, thống kê tần suất, bỏ dấu, slug và so sánh dòng. |
 
 Mở [trang chủ](index.html), chọn công cụ hoặc tải HTML và mở bằng trình duyệt tương thích. VI/EN tự chọn theo ngôn ngữ trình duyệt và có nút đổi giao diện, không tự dịch dữ liệu đầu vào. Các bản beta chưa được kiểm thử trên mọi thiết bị; kiểm tra kết quả trước khi sử dụng.
 
