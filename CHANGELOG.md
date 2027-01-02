@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 2027-01-02 — Image Prompt Builder 1.1.0-beta.1
+
+- Thư viện cá nhân lưu nhiều dự án, phiên bản, mẫu phong cách và đoạn dùng lại tại máy theo yêu cầu.
+- Nhập/xuất thư viện JSON, kiểm tra giới hạn; không đồng bộ hoặc tự gửi prompt.
+
 ## 2027-01-02 — Image File Toolkit 2.2.0-beta.1
 
 - Nén JPEG/WebP theo dung lượng mong muốn, báo rõ đạt hoặc chưa đạt; thêm cạnh dài tối đa tùy chỉnh.
