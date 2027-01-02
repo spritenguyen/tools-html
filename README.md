@@ -6,7 +6,7 @@ Bộ sưu tập tiện ích HTML miễn phí, phi thương mại, tự chứa, h
 
 | Công cụ | Phiên bản beta | Mô tả |
 | --- | --- | --- |
-| [Image Prompt Builder](tools/image-prompt-builder.html) | 1.0.0-beta.2 | Ghép prompt theo brief, preset, profile model. Không chạy AI, tự dịch hoặc tạo ảnh. |
+| [Image Prompt Builder](tools/image-prompt-builder.html) | 1.1.0-beta.1 | Ghép prompt theo brief, preset và profile model; thư viện dự án, lịch sử, preset cá nhân và snippet. Không chạy AI. |
 | [Image File Toolkit](tools/image-file-toolkit.html) | 2.2.0-beta.1 | Metadata, bảo toàn nguồn gốc, nén theo dung lượng mục tiêu, kích thước tùy chỉnh, trùng SHA-256, xem trước tên, ZIP và báo cáo. |
 | [QR Toolkit](tools/qr-toolkit.html) | 0.2.0-beta.1 | QR URL, văn bản, Wi-Fi, vCard, email, SMS, sự kiện; đọc QR, xuất ảnh tùy kích thước. |
 | [Vietnamese Text Toolkit](tools/vietnamese-text-toolkit.html) | 0.2.0-beta.1 | Chuẩn hóa, tìm/thay thế, lọc dòng, tiền tố/hậu tố, thống kê tần suất, bỏ dấu, slug và so sánh dòng. |
