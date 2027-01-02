@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 2027-01-02 — QR Toolkit 0.2.0-beta.1
+
+- Thêm mã email, SMS và sự kiện lịch; chọn kích thước PNG/SVG 512, 1024, 2048 px.
+- Giữ cơ chế đọc lại mã trước khi tải, không mở nội dung tự động; xử lý tại máy.
+
 ## 2027-01-02 — Vietnamese Text Toolkit 0.2.0-beta.1
 
 - Tìm/thay thế chuỗi nguyên văn, lọc dòng giữ/loại, tiền tố/hậu tố và tần suất token Unicode xuất TSV.
