@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## 2027-01-02 — Smart Notes 0.1.0-beta.1
+
+- Ghi chú và checklist, mẫu, tag, tìm kiếm không dấu, hạn, ghim, lưu trữ/thùng rác.
+- Tự lưu cục bộ theo lựa chọn, phát hiện xung đột tab, nhập thêm/sao lưu JSON và xuất Markdown.
+
 ## 2027-01-02 — Image Prompt Builder 1.1.0-beta.1
 
 - Thư viện cá nhân lưu nhiều dự án, phiên bản, mẫu phong cách và đoạn dùng lại tại máy theo yêu cầu.
